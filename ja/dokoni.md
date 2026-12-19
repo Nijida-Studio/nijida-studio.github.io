@@ -1,20 +1,16 @@
 ---
-layout: nijida-page
-lang: ja
+layout: null
 permalink: /ja/dokoni/
-nav_id: dokoni
-show_title: true
-kicker: 開発中
-title: Dokonie Ecosystemの概要
-excerpt: 小さなプロジェクトを組み合わせて、自由に構成できるモジュール式のワークベンチを目指します。
-translations:
-  de: /de/dokoni/
-  en: /en/dokoni/
-  ja: /ja/dokoni/
 ---
-
-Dokonie Ecosystemでは、数多くの小さなプロジェクトを開発しています。それぞれの機能を組み合わせて、用途に応じて自由に構成できるモジュール式のワークベンチを目指しています。
-
-## 開発で使うDaruma
-
-[Daruma](https://daruma.nijida.de/)は独立したプロジェクトです。Dokonie Ecosystemの開発では、DarumaのmacOS向けUnixツールやライブラリを日常的に活用しています。
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url=https://dokoni.nijida.de/ja/">
+    <link rel="canonical" href="https://dokoni.nijida.de/ja/">
+    <title>Dokonie Ecosystem</title>
+  </head>
+  <body>
+    <a href="https://dokoni.nijida.de/ja/">Dokonieの概要へ</a>
+  </body>
+</html>

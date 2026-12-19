@@ -15,7 +15,7 @@ project_sections:
     excerpt: 小さなプロジェクトを組み合わせて、自由に構成できるモジュール式のワークベンチを目指します。
     cards:
       - title: Dokonie Ecosystemの概要
-        url: /ja/dokoni/
+        url: https://dokoni.nijida.de/ja/
   - title: 独立プロジェクト
     excerpt: Darumaは独立して開発されています。Dokoniの開発には、Darumaのツールやライブラリを活用しています。
     cards:

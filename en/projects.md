@@ -15,7 +15,7 @@ project_sections:
     excerpt: Small projects for a modular workbench you can assemble to suit your needs.
     cards:
       - title: Dokonie Ecosystem overview
-        url: /en/dokoni/
+        url: https://dokoni.nijida.de/en/
   - title: Independent project
     excerpt: Daruma is an independent project. Dokoni development uses the tools and libraries it provides.
     cards:

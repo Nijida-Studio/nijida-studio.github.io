@@ -1,20 +1,16 @@
 ---
-layout: nijida-page
-lang: de
+layout: null
 permalink: /de/dokoni/
-nav_id: dokoni
-show_title: true
-kicker: In Entwicklung
-title: Dokonie Ecosystem im Überblick
-excerpt: Viele kleine Projekte für eine modulare, frei zusammenstellbare Workbench.
-translations:
-  de: /de/dokoni/
-  en: /en/dokoni/
-  ja: /ja/dokoni/
 ---
-
-Im Dokonie Ecosystem arbeiten wir an vielen kleineren Projekten. Ihre Bausteine sollen sich zu einer modularen Workbench verbinden lassen, die sich je nach Aufgabe frei zusammenstellen lässt.
-
-## Daruma in der Entwicklung
-
-[Daruma](https://daruma.nijida.de/) ist ein eigenständiges Projekt. Wir nutzen seine Unix-Werkzeuge und Bibliotheken für macOS regelmäßig bei der Entwicklung des Dokonie Ecosystems.
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url=https://dokoni.nijida.de/de/">
+    <link rel="canonical" href="https://dokoni.nijida.de/de/">
+    <title>Dokonie Ecosystem</title>
+  </head>
+  <body>
+    <a href="https://dokoni.nijida.de/de/">Zur Dokonie-Übersicht</a>
+  </body>
+</html>
