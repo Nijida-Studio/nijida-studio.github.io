@@ -6,26 +6,23 @@ nav_id: dokoni
 show_title: true
 kicker: In Entwicklung
 title: Dokoni Ecosystem
-excerpt: Ein noch entstehender Rahmen für Werkzeuge, Inhalte und Spielideen, die miteinander verbunden bleiben können.
+excerpt: Anwendungen und gemeinsame Bibliotheken, die als eigenständige Bausteine eines erweiterbaren Arbeitsumfelds entstehen.
 translations:
   de: /de/dokoni/
   en: /en/dokoni/
   ja: /ja/dokoni/
 ---
 
-## Eine Richtung, noch kein Versprechen
+## Ein Dateimanager, der mit seinen Werkzeugen wächst
 
-Dokoni ist derzeit eine Arbeitsidee. Das Ecosystem soll langfristig zeigen,
-wie unterschiedliche Projekte, offene Formate und kreative Werkzeuge sinnvoll
-zusammenwirken können, ohne Menschen an eine einzelne Anwendung zu binden.
+Dokoni entsteht als erweiterbarer Dateimanager. Er soll Dateien aus verschiedenen Quellen zugänglich machen und verwandte Aufgaben wie Projektarbeit und Versionsverwaltung an einem Ort zusammenführen. Viele kleine Bausteine dafür werden gerade parallel entwickelt. Einige sind eigenständige Anwendungen. Andere stellen Bibliotheken oder Funktionen bereit, die mehrere Anwendungen gemeinsam nutzen können.
 
-Fest stehen bislang nur die Leitlinien: offene Schnittstellen, lokale Kontrolle,
-portable Inhalte und verständliche Strukturen. Konkrete Funktionen und Termine
-werden erst veröffentlicht, wenn sie belastbar sind.
+## Woran wir arbeiten
 
-## Aktuelle Softwareprojekte
+- **[Dokoni Foundation](https://github.com/Nijida-Studio/Dokoni-Foundation)** entwickelt gemeinsame Bibliotheken für den Zugriff auf Ressourcen, die Datenablage und Einstellungen.
+- **[Kizuna](https://kizuna.nijida.de/)** verbindet GitHub Issues mit persönlichen Arbeitsabläufen wie Kalendern und Erinnerungen.
+- **[Akari CE](https://akari-ce.nijida.de/)** entwickelt Werkzeuge, um KI-Unterhaltungen aufzubewahren und wieder zugänglich zu machen.
 
-- **Kizuna** verbindet GitHub-Projektarbeit mit persönlichen Arbeitsabläufen.
-- **Akari CE** befindet sich in der Projektdefinition und erhält eine eigenständige Architektur.
+## Daruma in der Dokoni-Entwicklung
 
-AMTS und ODTS unterstützen diese Arbeit als offene Spezifikationen, sind selbst aber keine Software. Daruma ist ein internes Hilfsprojekt und wird nicht als Bestandteil des Dokoni Ecosystems geführt.
+[Daruma](https://daruma.nijida.de/) ist ein eigenständiges Projekt außerhalb des Dokoni-Ökosystems. Es entwickelt eine RPM-basierte Unix-Umgebung für macOS. In der Dokoni-Entwicklung nutzen wir Darumas Werkzeuge und Bibliotheken regelmäßig.

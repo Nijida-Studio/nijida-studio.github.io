@@ -5,7 +5,7 @@ permalink: /en/projects/
 nav_id: projects
 kicker: Open structures
 title: Projects
-excerpt: Open specifications and software projects each receive a clear and distinct place.
+excerpt: AMTS and ODTS, the independent Daruma project, and the projects around Dokoni.
 translations:
   de: /de/projekte/
   en: /en/projects/
@@ -24,9 +24,18 @@ project_sections:
         status: Specification
         meta: Open
         url: https://odts.nijida.de/en/
-  - title: Software
-    excerpt: Tools that grow from our own design work and are developed openly.
+  - title: Independent project
+    excerpt: Daruma is an independent project. Dokoni development uses the tools and libraries it provides.
     cards:
+      - title: Daruma
+        excerpt: RPM-based Unix tools for macOS on Apple Silicon.
+        url: https://daruma.nijida.de/
+  - title: Dokoni
+    excerpt: Applications and shared libraries being developed as separate parts of an extensible workspace.
+    cards:
+      - title: Dokoni overview
+        excerpt: An extensible file manager and the projects that complement it.
+        url: /en/dokoni/
       - title: Kizuna
         excerpt: Connects project work in GitHub Issues with personal workflows such as calendars and reminders.
         status: Software
@@ -39,6 +48,4 @@ project_sections:
         url: https://akari-ce.nijida.de/en/
 ---
 
-Each project receives its own subdomain so documentation, downloads, licences
-and repository content remain with the responsible project while the shared
-theme provides consistent orientation.
+Find Nijida Studio’s open specifications and project websites here.
