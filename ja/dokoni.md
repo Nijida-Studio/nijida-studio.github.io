@@ -6,14 +6,14 @@ nav_id: dokoni
 show_title: true
 kicker: 開発中
 title: Dokonie Ecosystemの概要
-excerpt: 小さなプロジェクトを組み合わせ、Dokoniを自由に構成できるモジュール式のワークベンチへと広げます。
+excerpt: 小さなプロジェクトを組み合わせて、自由に構成できるモジュール式のワークベンチを目指します。
 translations:
   de: /de/dokoni/
   en: /en/dokoni/
   ja: /ja/dokoni/
 ---
 
-Dokoniはファイルマネージャーです。Dokonie Ecosystemでは、ファイルマネージャーをワークベンチへと発展させるため、数多くの小さなプロジェクトを開発しています。用途に合わせて必要なモジュールを自由に組み合わせられることを目指しています。エコシステムは現在開発中です。
+Dokonie Ecosystemでは、数多くの小さなプロジェクトを開発しています。それぞれの機能を組み合わせて、用途に応じて自由に構成できるモジュール式のワークベンチを目指しています。
 
 ## 開発で使うDaruma
 

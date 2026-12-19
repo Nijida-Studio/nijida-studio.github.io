@@ -6,14 +6,14 @@ nav_id: dokoni
 show_title: true
 kicker: In Entwicklung
 title: Dokonie Ecosystem im Überblick
-excerpt: Viele kleine Projekte sollen Dokoni zu einer modularen, frei zusammenstellbaren Workbench erweitern.
+excerpt: Viele kleine Projekte für eine modulare, frei zusammenstellbare Workbench.
 translations:
   de: /de/dokoni/
   en: /en/dokoni/
   ja: /ja/dokoni/
 ---
 
-Dokoni ist der Dateimanager. Im Dokonie Ecosystem arbeiten wir an vielen kleineren Projekten, die den Dateimanager nach und nach zu einer Workbench erweitern sollen. Die Bausteine sollen sich frei zusammenstellen lassen, damit die Workbench zu den eigenen Aufgaben passt. Das Ecosystem ist im Aufbau.
+Im Dokonie Ecosystem arbeiten wir an vielen kleineren Projekten. Ihre Bausteine sollen sich zu einer modularen Workbench verbinden lassen, die sich je nach Aufgabe frei zusammenstellen lässt.
 
 ## Daruma in der Entwicklung
 

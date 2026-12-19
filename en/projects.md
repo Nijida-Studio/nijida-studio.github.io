@@ -12,7 +12,7 @@ translations:
   ja: /ja/projects/
 project_sections:
   - title: Dokonie Ecosystem
-    excerpt: Small projects that will extend Dokoni into a modular workbench you can assemble to suit your needs.
+    excerpt: Small projects for a modular workbench you can assemble to suit your needs.
     cards:
       - title: Dokonie Ecosystem overview
         url: /en/dokoni/

@@ -12,7 +12,7 @@ translations:
   ja: /ja/projects/
 project_sections:
   - title: Dokonie Ecosystem
-    excerpt: 小さなプロジェクトを組み合わせ、Dokoniを自由に構成できるモジュール式のワークベンチへと広げます。
+    excerpt: 小さなプロジェクトを組み合わせて、自由に構成できるモジュール式のワークベンチを目指します。
     cards:
       - title: Dokonie Ecosystemの概要
         url: /ja/dokoni/

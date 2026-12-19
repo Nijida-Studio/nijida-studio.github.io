@@ -6,14 +6,14 @@ nav_id: dokoni
 show_title: true
 kicker: In development
 title: Dokonie Ecosystem overview
-excerpt: Small projects that will extend Dokoni into a modular workbench you can assemble to suit your needs.
+excerpt: Small projects for a modular workbench you can assemble to suit your needs.
 translations:
   de: /de/dokoni/
   en: /en/dokoni/
   ja: /ja/dokoni/
 ---
 
-Dokoni is the file manager. In the Dokonie Ecosystem, we are developing many smaller projects that will gradually extend it into a workbench. The modules are designed to be combined freely so people can assemble a workbench around their own tasks. The ecosystem is in development.
+In the Dokonie Ecosystem, we are developing many smaller projects. Their components are meant to work together in a modular workbench that people can assemble around their own tasks.
 
 ## Daruma in development
 

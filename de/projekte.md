@@ -12,7 +12,7 @@ translations:
   ja: /ja/projects/
 project_sections:
   - title: Dokonie Ecosystem
-    excerpt: Viele kleine Projekte sollen Dokoni zu einer modularen, frei zusammenstellbaren Workbench erweitern.
+    excerpt: Viele kleine Projekte für eine modulare, frei zusammenstellbare Workbench.
     cards:
       - title: Dokonie Ecosystem im Überblick
         url: /de/dokoni/
