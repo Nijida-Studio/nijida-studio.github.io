@@ -5,24 +5,16 @@ permalink: /de/dokoni/
 nav_id: dokoni
 show_title: true
 kicker: In Entwicklung
-title: Dokoni Ecosystem
-excerpt: Anwendungen und gemeinsame Bibliotheken, die als eigenständige Bausteine eines erweiterbaren Arbeitsumfelds entstehen.
+title: Dokonie Ecosystem im Überblick
+excerpt: Viele kleine Projekte sollen Dokoni zu einer modularen, frei zusammenstellbaren Workbench erweitern.
 translations:
   de: /de/dokoni/
   en: /en/dokoni/
   ja: /ja/dokoni/
 ---
 
-## Ein Dateimanager, der mit seinen Werkzeugen wächst
+Dokoni ist der Dateimanager. Im Dokonie Ecosystem arbeiten wir an vielen kleineren Projekten, die den Dateimanager nach und nach zu einer Workbench erweitern sollen. Die Bausteine sollen sich frei zusammenstellen lassen, damit die Workbench zu den eigenen Aufgaben passt. Das Ecosystem ist im Aufbau.
 
-Dokoni entsteht als erweiterbarer Dateimanager. Er soll Dateien aus verschiedenen Quellen zugänglich machen und verwandte Aufgaben wie Projektarbeit und Versionsverwaltung an einem Ort zusammenführen. Viele kleine Bausteine dafür werden gerade parallel entwickelt. Einige sind eigenständige Anwendungen. Andere stellen Bibliotheken oder Funktionen bereit, die mehrere Anwendungen gemeinsam nutzen können.
+## Daruma in der Entwicklung
 
-## Woran wir arbeiten
-
-- **[Dokoni Foundation](https://github.com/Nijida-Studio/Dokoni-Foundation)** entwickelt gemeinsame Bibliotheken für den Zugriff auf Ressourcen, die Datenablage und Einstellungen.
-- **[Kizuna](https://kizuna.nijida.de/)** verbindet GitHub Issues mit persönlichen Arbeitsabläufen wie Kalendern und Erinnerungen.
-- **[Akari CE](https://akari-ce.nijida.de/)** entwickelt Werkzeuge, um KI-Unterhaltungen aufzubewahren und wieder zugänglich zu machen.
-
-## Daruma in der Dokoni-Entwicklung
-
-[Daruma](https://daruma.nijida.de/) ist ein eigenständiges Projekt außerhalb des Dokoni-Ökosystems. Es entwickelt eine RPM-basierte Unix-Umgebung für macOS. In der Dokoni-Entwicklung nutzen wir Darumas Werkzeuge und Bibliotheken regelmäßig.
+[Daruma](https://daruma.nijida.de/) ist ein eigenständiges Projekt. Wir nutzen seine Unix-Werkzeuge und Bibliotheken für macOS regelmäßig bei der Entwicklung des Dokonie Ecosystems.

@@ -5,12 +5,23 @@ permalink: /en/projects/
 nav_id: projects
 kicker: Open structures
 title: Projects
-excerpt: AMTS and ODTS, the independent Daruma project, and the projects around Dokoni.
+excerpt: The Dokonie Ecosystem, the independent Daruma project, and the AMTS and ODTS specifications.
 translations:
   de: /de/projekte/
   en: /en/projects/
   ja: /ja/projects/
 project_sections:
+  - title: Dokonie Ecosystem
+    excerpt: Small projects that will extend Dokoni into a modular workbench you can assemble to suit your needs.
+    cards:
+      - title: Dokonie Ecosystem overview
+        url: /en/dokoni/
+  - title: Independent project
+    excerpt: Daruma is an independent project. Dokoni development uses the tools and libraries it provides.
+    cards:
+      - title: Daruma
+        excerpt: RPM-based Unix tools for macOS on Apple Silicon.
+        url: https://daruma.nijida.de/
   - title: Specifications
     excerpt: Freely usable descriptions of structures and working methods, not applications.
     cards:
@@ -24,28 +35,7 @@ project_sections:
         status: Specification
         meta: Open
         url: https://odts.nijida.de/en/
-  - title: Independent project
-    excerpt: Daruma is an independent project. Dokoni development uses the tools and libraries it provides.
-    cards:
-      - title: Daruma
-        excerpt: RPM-based Unix tools for macOS on Apple Silicon.
-        url: https://daruma.nijida.de/
-  - title: Dokoni
-    excerpt: Applications and shared libraries being developed as separate parts of an extensible workspace.
-    cards:
-      - title: Dokoni overview
-        excerpt: An extensible file manager and the projects that complement it.
-        url: /en/dokoni/
-      - title: Kizuna
-        excerpt: Connects project work in GitHub Issues with personal workflows such as calendars and reminders.
-        status: Software
-        meta: Early development
-        url: https://kizuna.nijida.de/en/
-      - title: Akari CE
-        excerpt: An independent Dokoni software project whose purpose and architecture are currently being defined.
-        status: Software
-        meta: Definition phase
-        url: https://akari-ce.nijida.de/en/
+
 ---
 
 Find Nijida Studio’s open specifications and project websites here.
